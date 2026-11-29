@@ -1,7 +1,5 @@
 import { type CarbonIconProps } from 'carbon-icons-svelte';
 import type { Component } from 'svelte';
-import type { CallState } from './enums';
-import type { RegistererState } from 'sip.js';
 import { ApiStatus } from './enums';
 import type { LngLatLike } from 'maplibre-gl';
 
@@ -117,18 +115,6 @@ export interface NetworkServiceState {
 	apiStatus: ApiStatus;
 	mode: Mode | null;
 	coordinates: string[];
-}
-
-export interface CallServiceState {
-	callState: CallState;
-	registererState: RegistererState;
-	errorMessage: string | null;
-	callerId: string | null;
-	isMicrophoneMuted: boolean;
-	isSpeakerMuted: boolean;
-	callDuration: number;
-	remoteStream: MediaStream | null;
-	localHTMLAudioElement: HTMLAudioElement | null;
 }
 
 export type State = 'idle' | 'pending' | 'success' | 'error';

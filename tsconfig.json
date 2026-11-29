@@ -4,5 +4,7 @@
 		"sourceMap": true,
 		"strict": true
 	},
-	"include": ["src", "vite.config.ts"]
+	"include": ["src", "vite.config.ts"],
+	// the service worker is its own project, see src/service-worker/tsconfig.json
+	"exclude": ["src/service-worker"]
 }
