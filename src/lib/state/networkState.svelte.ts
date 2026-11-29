@@ -1,10 +1,10 @@
 import { goto } from '$app/navigation';
 import { resolve } from '$app/paths';
-import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$env/static/public';
-import { apiFetch } from '$lib/api';
-import { getCity } from '$lib/config/city';
-import { ApiStatus, BoxMode, DeviceType } from '$lib/enums';
-import type { Mode } from '$lib/types';
+import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$app/env/public';
+import { apiFetch } from '#lib/api.ts';
+import { getCity } from '#lib/config/city.ts';
+import { ApiStatus, BoxMode, DeviceType } from '#lib/enums.ts';
+import type { Mode, NetworkError } from '#lib/types.ts';
 import type { LngLatLike } from 'maplibre-gl';
 
 // Constants
@@ -19,7 +19,7 @@ let pingIntervalId: ReturnType<typeof setInterval> | null = $state<ReturnType<
 export const NetworkStore = $state({
 	// Core state properties
 	isCaptivePortal: false,
-	errorMessage: null as string | null,
+	errorMessage: null as NetworkError | null,
 	apiStatus: ApiStatus.UNAVAILABLE,
 	lastPingTime: null as Date | null,
 	mode: null as Mode | null,
@@ -29,17 +29,14 @@ export const NetworkStore = $state({
 	initialized: false
 });
 
-const setError = (message: string | null): void => {
-	console.log(message);
-	NetworkStore.errorMessage = message;
-	if (message) {
-		console.error(`[NetworkService] Error state set: ${message}`);
-	}
+/** errorMessage is a translation key, so the details only go to the console */
+const setError = (key: NetworkError, detail: string): void => {
+	NetworkStore.errorMessage = key;
+	console.error(`[NetworkService] ${detail}`);
 };
 
 const isCaptivePortalCheck = async (): Promise<boolean> => {
 	const ua = navigator.userAgent;
-
 	const isCaptiveShell =
 		/Captive/.test(ua) ||
 		/CaptiveNetworkSupport/.test(ua) ||
@@ -65,7 +62,10 @@ const isCaptivePortalCheck = async (): Promise<boolean> => {
 			stream.getTracks().forEach((track) => track.stop());
 			return false;
 		} catch (error) {
-			setError(`Media access error: ${error instanceof Error ? error.message : String(error)}`);
+			setError(
+				'audio',
+				`Media access error: ${error instanceof Error ? error.message : String(error)}`
+			);
 		}
 	} else {
 		console.warn('mediaDevices.getUserMedia not available.');
@@ -138,7 +138,10 @@ const fetchMode = async (): Promise<Mode | null> => {
 			coordinates: response.coordinates || getCity().fallbackCoordinates
 		};
 	} catch (error) {
-		setError(`Failed to fetch mode: ${error instanceof Error ? error.message : String(error)}`);
+		// No setError here: pingApi sets 'network' when this returns null
+		console.error(
+			`[NetworkService] Failed to fetch mode: ${error instanceof Error ? error.message : String(error)}`
+		);
 		return null;
 	}
 };
@@ -158,10 +161,13 @@ export const setMeFree = async (): Promise<void> => {
 		}
 
 		goto(resolve('/'), {
-			noScroll: true
+			reset: false
 		});
 	} catch (error) {
-		setError(`Failed to set me free: ${error instanceof Error ? error.message : String(error)}`);
+		setError(
+			'server',
+			`Failed to set me free: ${error instanceof Error ? error.message : String(error)}`
+		);
 	}
 };
 
@@ -194,7 +200,10 @@ const pingApi = async () => {
 		NetworkStore.coordinates = mode.coordinates;
 		NetworkStore.mode = mode;
 	} catch (error: unknown) {
-		setError(`Ping API error: ${error instanceof Error ? error.message : String(error)}`);
+		setError(
+			'unknown',
+			`Ping API error: ${error instanceof Error ? error.message : String(error)}`
+		);
 	}
 };
 
@@ -279,6 +288,9 @@ export function toggleMode() {
 		});
 		return response;
 	} catch (error) {
-		setError(`Failed to toggle mode: ${error instanceof Error ? error.message : String(error)}`);
+		setError(
+			'server',
+			`Failed to toggle mode: ${error instanceof Error ? error.message : String(error)}`
+		);
 	}
 }

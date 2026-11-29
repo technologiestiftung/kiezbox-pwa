@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { t } from '$lib/translations';
+	import { t } from '#lib/translations.js';
 	import { onMount } from 'svelte';
 	import EmergencyCallButton from './EmergencyCallButton.svelte';
 	let { isEmergency, onClick, showDialer } = $props();

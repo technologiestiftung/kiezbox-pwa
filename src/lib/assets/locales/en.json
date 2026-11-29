@@ -321,6 +321,7 @@
 			}
 		},
 		"popup": {
+			"title": "Details",
 			"labels": {
 				"free": "Free of charge",
 				"wheelchair": "Wheelchair accessible",

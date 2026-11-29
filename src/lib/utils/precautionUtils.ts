@@ -1,5 +1,5 @@
-import type { TabItem, InfoBoxItem, Link } from '$lib/types';
-import deLocaleFile from '$lib/assets/locales/de.json';
+import type { TabItem, InfoBoxItem, Link } from '#lib/types.ts';
+import deLocaleFile from '#lib/assets/locales/de.json';
 
 /**
  * Type definition for the value of a nested object structure

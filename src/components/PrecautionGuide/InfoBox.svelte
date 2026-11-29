@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { InfoBoxItem } from '$lib/types';
+	import type { InfoBoxItem } from '#lib/types.ts';
 
 	let { infoBoxItem }: { infoBoxItem: InfoBoxItem } = $props();
 </script>

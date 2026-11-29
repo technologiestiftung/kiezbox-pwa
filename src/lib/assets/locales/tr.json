@@ -321,6 +321,7 @@
 			}
 		},
 		"popup": {
+			"title": "Ayrıntılar",
 			"labels": {
 				"free": "Ücretsiz",
 				"wheelchair": "Engelli erişimine uygun",

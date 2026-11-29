@@ -2,7 +2,7 @@
 	import { AlertDialog as AlertDialogPrimitive, type WithoutChildrenOrChild } from "bits-ui";
 	import type { Snippet } from "svelte";
 	import * as AlertDialog from "./index.js";
-	import { cn, flyAndScale } from "$lib/utils.js";
+	import { cn, flyAndScale } from "#lib/utils.ts";
 
 	let {
 		ref = $bindable(null),
