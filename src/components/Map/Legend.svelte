@@ -4,11 +4,11 @@
 		AccordionContent,
 		AccordionItem,
 		AccordionTrigger
-	} from '$lib/components/ui/accordion';
-	import { Checkbox } from '$lib/components/ui/checkbox';
-	import { poiLayers } from '$lib/config/poi';
-	import { layerState } from '$lib/state/layerState.svelte';
-	import { t } from '$lib/translations';
+	} from '#lib/components/ui/accordion/index.ts';
+	import { Checkbox } from '#lib/components/ui/checkbox/index.ts';
+	import { poiLayers } from '#lib/config/poi.ts';
+	import { layerState } from '#lib/state/layerState.svelte.ts';
+	import { t } from '#lib/translations.js';
 
 	let isOpen = $state(false);
 	const layers = poiLayers();

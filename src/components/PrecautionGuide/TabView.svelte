@@ -1,6 +1,6 @@
 <script lang="ts">
-	import * as Tabs from '$lib/components/ui/tabs';
-	import type { TabItem } from '$lib/types'; // Adjust the import path as needed
+	import * as Tabs from '#lib/components/ui/tabs/index.ts';
+	import type { TabItem } from '#lib/types.ts'; // Adjust the import path as needed
 	import InfoBox from './InfoBox.svelte';
 	let { tabItems }: { tabItems: TabItem[] } = $props();
 </script>

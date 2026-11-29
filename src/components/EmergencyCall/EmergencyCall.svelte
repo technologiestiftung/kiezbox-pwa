@@ -1,6 +1,6 @@
 <script lang="ts">
-	import { getBox } from '$lib/config/box';
-	import { t } from '$lib/translations';
+	import { getBox } from '#lib/config/box.ts';
+	import { t } from '#lib/translations.js';
 	import { onDestroy } from 'svelte';
 	import { toast } from 'svelte-sonner';
 	import CallScreen from './CallScreen.svelte';
@@ -20,9 +20,9 @@
 		getCallStatus,
 		getCallButtonText,
 		isCloseDisabled as getIsCloseDisabled
-	} from '$lib/state/callState.svelte';
-	import { ApiStatus, CallState } from '$lib/enums';
-	import { NetworkStore, setMeFree, toggleMode } from '$lib/state/networkState.svelte';
+	} from '#lib/state/callState.svelte.ts';
+	import { ApiStatus, CallState } from '#lib/enums.ts';
+	import { NetworkStore, setMeFree, toggleMode } from '#lib/state/networkState.svelte.ts';
 
 	let isModal = $state(false);
 

@@ -1,14 +1,14 @@
 <script lang="ts">
-	import * as Card from '$lib/components/ui/card';
-	import { getCity } from '$lib/config/city';
-	import { poiLayers } from '$lib/config/poi';
-	import { popupRows, type PopupRow } from '$lib/config/popup';
-	import { mapState, poiState } from '$lib/state/state.svelte';
+	import * as Card from '#lib/components/ui/card/index.ts';
+	import { getCity } from '#lib/config/city.ts';
+	import { poiLayers } from '#lib/config/poi.ts';
+	import { popupRows, type PopupRow } from '#lib/config/popup.ts';
+	import { mapState, poiState } from '#lib/state/state.svelte.ts';
 	import Checkmark from 'carbon-icons-svelte/lib/Checkmark.svelte';
 	import CloseLarge from 'carbon-icons-svelte/lib/CloseLarge.svelte';
 	import CloseOutline from 'carbon-icons-svelte/lib/CloseOutline.svelte';
 	import { onMount } from 'svelte';
-	import { t } from '$lib/translations';
+	import { t } from '#lib/translations.js';
 
 	let cardRef: HTMLDivElement | undefined = $state();
 

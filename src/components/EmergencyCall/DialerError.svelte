@@ -1,8 +1,8 @@
 <script lang="ts">
 	import Copy from 'carbon-icons-svelte/lib/Copy.svelte';
-	import { t } from '$lib/translations';
+	import { t } from '#lib/translations.js';
 	import { onMount } from 'svelte';
-	import { getBox } from '$lib/config/box';
+	import { getBox } from '#lib/config/box.ts';
 
 	let { errorMessage, onClick } = $props();
 

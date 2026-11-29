@@ -1,10 +1,10 @@
 import { goto } from '$app/navigation';
 import { resolve } from '$app/paths';
 import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$app/env/public';
-import { apiFetch } from '$lib/api';
-import { getCity } from '$lib/config/city';
-import { ApiStatus, BoxMode, DeviceType } from '$lib/enums';
-import type { Mode } from '$lib/types';
+import { apiFetch } from '#lib/api.ts';
+import { getCity } from '#lib/config/city.ts';
+import { ApiStatus, BoxMode, DeviceType } from '#lib/enums.ts';
+import type { Mode } from '#lib/types.ts';
 import type { LngLatLike } from 'maplibre-gl';
 
 // Constants
@@ -157,7 +157,7 @@ export const setMeFree = async (): Promise<void> => {
 		}
 
 		goto(resolve('/'), {
-			noScroll: true
+			reset: false
 		});
 	} catch (error) {
 		setError(`Failed to set me free: ${error instanceof Error ? error.message : String(error)}`);

@@ -8,7 +8,7 @@ import {
 	PUBLIC_KB_TARGET_URI,
 	PUBLIC_LOG_LEVEL
 } from '$app/env/public';
-import type { BoxConfig, LogLevel } from '$lib/types';
+import type { BoxConfig, LogLevel } from '#lib/types.ts';
 
 const LOG_LEVELS: readonly LogLevel[] = ['debug', 'log', 'warn', 'error'];
 const logLevel = (value: unknown, fallback: LogLevel): LogLevel =>

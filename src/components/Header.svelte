@@ -1,7 +1,7 @@
 <script lang="ts">
-	import wimmelbild from '$lib/assets/GDB-Wimmelbild.png';
-	import logo from '$lib/assets/kiezbox-logo.svg';
-	import { t } from '$lib/translations';
+	import wimmelbild from '#lib/assets/GDB-Wimmelbild.png';
+	import logo from '#lib/assets/kiezbox-logo.svg';
+	import { t } from '#lib/translations.js';
 </script>
 
 {#snippet figure()}

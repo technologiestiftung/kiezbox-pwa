@@ -3,6 +3,10 @@
 	"private": true,
 	"version": "1.1.0",
 	"type": "module",
+	"imports": {
+		"#lib": "./src/lib/index.ts",
+		"#lib/*": "./src/lib/*"
+	},
 	"packageManager": "npm@11.21.3",
 	"engines": {
 		"npm": ">=11 <12"

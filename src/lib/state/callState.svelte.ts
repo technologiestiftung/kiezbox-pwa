@@ -1,9 +1,9 @@
 import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$app/env/public';
-import { apiFetch } from '$lib/api';
-import { getBox } from '$lib/config/box';
-import { CallState } from '$lib/enums';
-import type { SessionResponse, SIPUser } from '$lib/types';
-import { assignStream } from '$lib/utils/callUtils';
+import { apiFetch } from '#lib/api.ts';
+import { getBox } from '#lib/config/box.ts';
+import { CallState } from '#lib/enums.ts';
+import type { SessionResponse, SIPUser } from '#lib/types.ts';
+import { assignStream } from '#lib/utils/callUtils.ts';
 import {
 	Invitation,
 	Inviter,

@@ -1,7 +1,7 @@
 <script lang="ts">
-	import { loadBox } from '$lib/config/box';
-	import { loadCity } from '$lib/config/city';
-	import { i18n } from '$lib/translations';
+	import { loadBox } from '#lib/config/box.ts';
+	import { loadCity } from '#lib/config/city.ts';
+	import { i18n } from '#lib/translations.js';
 	import { onMount } from 'svelte';
 	import '../app.css';
 
