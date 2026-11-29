@@ -108,9 +108,12 @@ export interface Link {
 	text: string;
 }
 
+/** Keys under content.emergency_phone.error.messages, shown translated by DialerError */
+export type NetworkError = 'network' | 'audio' | 'captive-portal' | 'server' | 'unknown';
+
 export interface NetworkServiceState {
 	isCaptivePortal: boolean;
-	errorMessage: string | null;
+	errorMessage: NetworkError | null;
 	lastPingTime: Date | null;
 	apiStatus: ApiStatus;
 	mode: Mode | null;

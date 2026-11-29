@@ -17,7 +17,7 @@
 	const activeLayer = $derived(
 		layers.find((layer) => layer.layerId === poiState.layer?.id) || null
 	);
-	const title = $derived(activeLayer?.label || 'Details');
+	const title = $derived(activeLayer?.label || 'map.popup.title');
 	const hasContent = $derived(content.length > 0);
 
 	/** Translation if there is one, otherwise the key itself is shown (plain text in poi-map.json) */
