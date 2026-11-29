@@ -73,9 +73,6 @@
 		"sveltekit-i18n": "^3.0.0",
 		"tailwindcss-animate": "^1.0.7"
 	},
-	"overrides": {
-		"cookie": "^0.7.2"
-	},
 	"allowScripts": {
 		"fsevents@2.3.3": true
 	}
