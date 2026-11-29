@@ -1,6 +1,6 @@
 import { goto } from '$app/navigation';
 import { resolve } from '$app/paths';
-import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$env/static/public';
+import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$app/env/public';
 import { apiFetch } from '$lib/api';
 import { getCity } from '$lib/config/city';
 import { ApiStatus, BoxMode, DeviceType } from '$lib/enums';
@@ -39,7 +39,6 @@ const setError = (message: string | null): void => {
 
 const isCaptivePortalCheck = async (): Promise<boolean> => {
 	const ua = navigator.userAgent;
-
 	const isCaptiveShell =
 		/Captive/.test(ua) ||
 		/CaptiveNetworkSupport/.test(ua) ||

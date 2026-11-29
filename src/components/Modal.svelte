@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
+	import { browser } from '$app/env';
 	import Button from '$lib/components/ui/button/button.svelte';
 	import { Toaster } from '$lib/components/ui/sonner';
 	import { t } from '$lib/translations';
@@ -55,7 +55,8 @@
 	>
 		{@render children?.()}
 	</div>
-	<Toaster></Toaster>
+
+	<Toaster />
 </dialog>
 
 <style>

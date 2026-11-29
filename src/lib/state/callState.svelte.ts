@@ -1,4 +1,4 @@
-import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$env/static/public';
+import { PUBLIC_APP_HOSTNAME, PUBLIC_WSS_PATH } from '$app/env/public';
 import { apiFetch } from '$lib/api';
 import { getBox } from '$lib/config/box';
 import { CallState } from '$lib/enums';
@@ -13,8 +13,8 @@ import {
 	SessionState,
 	UserAgent,
 	Web,
-	type UserAgentDelegate,
-	type InviterInviteOptions
+	type InviterInviteOptions,
+	type UserAgentDelegate
 } from 'sip.js';
 import type { IncomingResponse, OutgoingRequestDelegate } from 'sip.js/lib/core';
 
@@ -384,7 +384,7 @@ export const createUserAgent = async (sipUser: SIPUser): Promise<void> => {
 			if (!uri) throw new Error(`Failed to create URI from ${kbURI}`);
 
 			userAgent = new UserAgent({
-				uri: uri,
+				uri,
 				transportOptions: {
 					server: kbWSS,
 					connectionTimeout: 100,
@@ -772,8 +772,9 @@ export const getCallStatus = (translateFn?: (key: string) => string): string | n
 		case CallState.INITIALIZED:
 			return null;
 		default:
-			return null; // No status for other states
+			return null;
 	}
+	// No status for other states
 };
 
 /**

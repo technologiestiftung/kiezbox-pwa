@@ -7,11 +7,10 @@ import {
 	PUBLIC_KB_DEMO_TARGET_URI,
 	PUBLIC_KB_TARGET_URI,
 	PUBLIC_LOG_LEVEL
-} from '$env/static/public';
+} from '$app/env/public';
 import type { BoxConfig, LogLevel } from '$lib/types';
 
 const LOG_LEVELS: readonly LogLevel[] = ['debug', 'log', 'warn', 'error'];
-
 const logLevel = (value: unknown, fallback: LogLevel): LogLevel =>
 	LOG_LEVELS.includes(value as LogLevel) ? (value as LogLevel) : fallback;
 
