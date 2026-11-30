@@ -1,5 +1,5 @@
 <script>
-	import Button from '$lib/components/ui/button/button.svelte';
+	import Button from '#lib/components/ui/button/button.svelte';
 	import { Phone } from 'carbon-icons-svelte';
 	let { onClick, isActive, buttonText, disabled } = $props();
 </script>
@@ -10,5 +10,5 @@
 	{disabled}
 >
 	<Phone class="size-[1.5rem]" />
-	{buttonText}</Button
->
+	{buttonText}
+</Button>

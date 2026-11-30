@@ -1,17 +1,19 @@
 <script lang="ts">
 	import Copy from 'carbon-icons-svelte/lib/Copy.svelte';
-	import { t } from '$lib/translations';
+	import { t } from '#lib/translations.js';
 	import { onMount } from 'svelte';
-	import { PUBLIC_API_URL } from '$env/static/public';
+	import { getBox } from '#lib/config/box.ts';
+	import type { NetworkError } from '#lib/types.ts';
 
-	let { errorMessage, onClick } = $props();
+	let { errorMessage, onClick }: { errorMessage: NetworkError | null; onClick: () => void } =
+		$props();
 
 	let currentUrl = $state('');
 
 	onMount(() => {
 		// Ensure the URL is updated if the component is mounted after navigation
 		// currentUrl = window.location.href;
-		currentUrl = PUBLIC_API_URL;
+		currentUrl = getBox().apiUrl;
 	});
 
 	const copyToClipboard = () => {
@@ -23,11 +25,13 @@
 	<div class=" flex justify-center p-6 md:w-[29rem]">
 		<div class="notruf-container flex flex-col items-start gap-2">
 			<span class="body-large-bold text-error">
-				{$t('content.emergency_phone.error.title')}
+				{t('content.emergency_phone.error.title')}
 			</span>
-			<span class="body-text text-error">
-				{$t('content.emergency_phone.error.messages.' + errorMessage)}
-			</span>
+			{#if errorMessage}
+				<span class="body-text text-error">
+					{t('content.emergency_phone.error.messages.' + errorMessage)}
+				</span>
+			{/if}
 			<div class="flex items-center gap-4">
 				<a
 					href={currentUrl}
@@ -48,7 +52,7 @@
 				class="bg-notruf-rot hover:bg-notruf-rot mt-4 w-full cursor-pointer rounded px-4 py-2 text-white dark:text-white"
 				onclick={onClick}
 			>
-				{$t('content.emergency_phone.error.button')}
+				{t('content.emergency_phone.error.button')}
 			</button>
 		</div>
 	</div>

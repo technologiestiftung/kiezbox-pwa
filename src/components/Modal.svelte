@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
-	import Button from '$lib/components/ui/button/button.svelte';
-	import { Toaster } from '$lib/components/ui/sonner';
-	import { t } from '$lib/translations';
+	import { browser } from '$app/env';
+	import Button from '#lib/components/ui/button/button.svelte';
+	import { Toaster } from '#lib/components/ui/sonner/index.ts';
+	import { t } from '#lib/translations.js';
 	import { CloseOutline } from 'carbon-icons-svelte';
 
 	let { children, isModal, close, disabled } = $props();
@@ -36,7 +36,7 @@
 		if (e.target === dialog) close();
 	}}
 	class="modal-root [&[open]]:animate-zoom [&[open]::backdrop]:animate-fade [&::backdrop]:bg-body-black/85
-    fixed inset-0 m-auto h-[calc(100vh-15rem)] rounded md:h-[45rem] md:w-[29rem] [&::backdrop]:backdrop-blur-sm"
+    fixed inset-0 m-auto h-[calc(100vh-13rem)] rounded md:h-[45rem] md:w-[29rem] [&::backdrop]:backdrop-blur-sm"
 >
 	<div class="bg-purple-light sticky flex h-12 items-center justify-end">
 		<Button
@@ -45,7 +45,7 @@
 			onclick={close}
 			{disabled}
 		>
-			<span class="text-body-black">{$t('common.button.close')}</span>
+			<span class="text-body-black">{t('common.button.close')}</span>
 			<CloseOutline class="text-body-black size-6" />
 		</Button>
 	</div>
@@ -55,7 +55,8 @@
 	>
 		{@render children?.()}
 	</div>
-	<Toaster></Toaster>
+
+	<Toaster />
 </dialog>
 
 <style>

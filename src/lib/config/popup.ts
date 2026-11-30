@@ -2,7 +2,7 @@
 // Builds the rows of the map popup from a POI's properties and the city's poi/poi-map.json.
 // What the properties mean depends on where a city's data comes from, so the city folder
 // describes it, not the app.
-import type { PoiField } from '$lib/types';
+import type { PoiField } from '#lib/types.ts';
 
 export interface PopupRow {
 	/** Key in poi-map.json, unique per POI */

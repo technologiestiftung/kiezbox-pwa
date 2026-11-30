@@ -1,18 +1,19 @@
-/// <reference types="@sveltejs/kit" />
-/// <reference lib="webworker" />
-
-declare let self: ServiceWorkerGlobalScope;
-
-import { build, files, version } from '$service-worker';
-import { CITY_PATH } from '$lib/config/city';
-import type { CityManifest } from '$lib/types';
+import { version } from '$app/env';
+import { assets, immutable } from '$app/manifest';
+import { self } from '$app/service-worker';
+import { CITY_PATH } from '#lib/config/city.ts';
+import type { CityManifest } from '#lib/types.ts';
 
 // The app and the city data (/city/: tiles, POIs, texts) are updated independently, so they get
 // separate caches: an app update replaces APP_CACHE but keeps CITY_CACHE, and new city data
 // (a different dataVersion in /city/city.json) replaces CITY_CACHE but leaves the app alone.
 const APP_CACHE = `app-${version}`;
 const CITY_CACHE = 'city-data';
-const ASSETS = [...build, ...files];
+// $app/manifest paths are relative to the base path, where the service worker itself lives; the
+// fetch handler below compares absolute pathnames
+const ASSETS = [...immutable, ...assets].map(
+	(file) => new URL(file.path, self.location.href).pathname
+);
 const MANIFEST_PATH = `${CITY_PATH}/city.json`;
 
 // SW is automatically registered in SvelteKit if a service-worker.js/ts is present

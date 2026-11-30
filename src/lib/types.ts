@@ -1,7 +1,5 @@
 import { type CarbonIconProps } from 'carbon-icons-svelte';
 import type { Component } from 'svelte';
-import type { CallState } from './enums';
-import type { RegistererState } from 'sip.js';
 import { ApiStatus } from './enums';
 import type { LngLatLike } from 'maplibre-gl';
 
@@ -79,11 +77,18 @@ export interface CityManifest extends CityConfig {
 
 /** /box.json on the Kiezbox, see src/lib/config/box.ts */
 export interface BoxConfig {
+	/** Base URL of this box's device API (/api/mode, /api/session, …), without trailing slash */
+	apiUrl: string;
 	/** SIP target in emergency mode */
 	targetUri: string;
 	/** SIP target in demo/normal mode */
 	demoTargetUri: string;
+	/** log level of the SIP client in the browser console */
+	logLevel: LogLevel;
 }
+
+/** log levels of sip.js */
+export type LogLevel = 'debug' | 'log' | 'warn' | 'error';
 
 export interface Mode {
 	status: number;
@@ -103,25 +108,16 @@ export interface Link {
 	text: string;
 }
 
+/** Keys under content.emergency_phone.error.messages, shown translated by DialerError */
+export type NetworkError = 'network' | 'audio' | 'captive-portal' | 'server' | 'unknown';
+
 export interface NetworkServiceState {
 	isCaptivePortal: boolean;
-	errorMessage: string | null;
+	errorMessage: NetworkError | null;
 	lastPingTime: Date | null;
 	apiStatus: ApiStatus;
 	mode: Mode | null;
 	coordinates: string[];
-}
-
-export interface CallServiceState {
-	callState: CallState;
-	registererState: RegistererState;
-	errorMessage: string | null;
-	callerId: string | null;
-	isMicrophoneMuted: boolean;
-	isSpeakerMuted: boolean;
-	callDuration: number;
-	remoteStream: MediaStream | null;
-	localHTMLAudioElement: HTMLAudioElement | null;
 }
 
 export type State = 'idle' | 'pending' | 'success' | 'error';
@@ -135,6 +131,8 @@ export type SIPUser = {
 
 export type SessionResponse = {
 	extension: string | number;
+	/** SIP username, from the gateway */
+	username?: string;
 	password: string;
 	timestamp: number;
 };

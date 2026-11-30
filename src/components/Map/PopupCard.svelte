@@ -1,14 +1,14 @@
 <script lang="ts">
-	import * as Card from '$lib/components/ui/card';
-	import { getCity } from '$lib/config/city';
-	import { poiLayers } from '$lib/config/poi';
-	import { popupRows, type PopupRow } from '$lib/config/popup';
-	import { mapState, poiState } from '$lib/state/state.svelte';
+	import * as Card from '#lib/components/ui/card/index.ts';
+	import { getCity } from '#lib/config/city.ts';
+	import { poiLayers } from '#lib/config/poi.ts';
+	import { popupRows, type PopupRow } from '#lib/config/popup.ts';
+	import { mapState, poiState } from '#lib/state/state.svelte.ts';
 	import Checkmark from 'carbon-icons-svelte/lib/Checkmark.svelte';
 	import CloseLarge from 'carbon-icons-svelte/lib/CloseLarge.svelte';
 	import CloseOutline from 'carbon-icons-svelte/lib/CloseOutline.svelte';
 	import { onMount } from 'svelte';
-	import { t } from '$lib/translations';
+	import { t } from '#lib/translations.js';
 
 	let cardRef: HTMLDivElement | undefined = $state();
 
@@ -17,12 +17,12 @@
 	const activeLayer = $derived(
 		layers.find((layer) => layer.layerId === poiState.layer?.id) || null
 	);
-	const title = $derived(activeLayer?.label || 'Details');
+	const title = $derived(activeLayer?.label || 'map.popup.title');
 	const hasContent = $derived(content.length > 0);
 
 	/** Translation if there is one, otherwise the key itself is shown (plain text in poi-map.json) */
 	const translateOr = (prefix: string, key: string) => {
-		const text = $t(`${prefix}.${key}`);
+		const text = t(`${prefix}.${key}`);
 		return text === `${prefix}.${key}` ? key : text;
 	};
 	let arrowPosition = $state({ left: '50%', top: '0', transform: 'translateX(-50%)' });
@@ -112,7 +112,6 @@
 		const isCornerCase = absDx > cardWidth * 0.35 && absDy > cardHeight * 0.35;
 
 		if (isCornerCase) {
-			console.log('Corner case detected early');
 			if (dx > 0 && dy > 0) {
 				arrowDirection = 'topLeft';
 				arrowPosition = { left: '0', top: '0', transform: 'translate(-50%, -50%)' };
@@ -195,7 +194,7 @@
 	<Card.Root class="relative m-2 w-60">
 		<Card.Header>
 			<Card.Title class="flex items-center justify-between">
-				<span>{$t(title)}</span>
+				<span>{t(title)}</span>
 				<button class="text-purple-dark cursor-pointer bg-transparent" onclick={handlePopupClose}>
 					<CloseOutline fill="#5d508b" size={24} />
 				</button>
