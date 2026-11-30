@@ -111,8 +111,7 @@
 		);
 		map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
 		map.addControl(new maplibregl.FullscreenControl(), 'top-right');
-		// Always expanded: OSM attribution must be visible without user interaction
-		map.addControl(new maplibregl.AttributionControl({ compact: false }), 'top-left');
+		map.addControl(new maplibregl.AttributionControl({ compact: false }), 'top-right');
 
 		map.on(
 			'click',
