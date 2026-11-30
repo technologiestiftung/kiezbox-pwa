@@ -111,7 +111,7 @@
 		);
 		map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
 		map.addControl(new maplibregl.FullscreenControl(), 'top-right');
-		map.addControl(new maplibregl.AttributionControl({ compact: false }), 'top-right');
+		map.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
 
 		map.on(
 			'click',
