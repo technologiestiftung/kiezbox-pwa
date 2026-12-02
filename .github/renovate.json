@@ -4,7 +4,7 @@
 	"baseBranchPatterns": ["staging"],
 	"timezone": "Europe/Berlin",
 	"description": "Schedule monthly before 6 AM on the 15th",
-	"schedule": ["0 6 15 * *"],
+	"schedule": ["* 0-5 15 * *"],
 	"minimumReleaseAge": "14 days",
 	"prConcurrentLimit": 3,
 	"packageRules": [
