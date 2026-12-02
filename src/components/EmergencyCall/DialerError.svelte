@@ -1,10 +1,12 @@
 <script lang="ts">
 	import Copy from 'carbon-icons-svelte/lib/Copy.svelte';
-	import { t } from '$lib/translations';
+	import { t } from '#lib/translations.js';
 	import { onMount } from 'svelte';
-	import { getBox } from '$lib/config/box';
+	import { getBox } from '#lib/config/box.ts';
+	import type { NetworkError } from '#lib/types.ts';
 
-	let { errorMessage, onClick } = $props();
+	let { errorMessage, onClick }: { errorMessage: NetworkError | null; onClick: () => void } =
+		$props();
 
 	let currentUrl = $state('');
 
@@ -25,9 +27,11 @@
 			<span class="body-large-bold text-error">
 				{t('content.emergency_phone.error.title')}
 			</span>
-			<span class="body-text text-error">
-				{t('content.emergency_phone.error.messages.' + errorMessage)}
-			</span>
+			{#if errorMessage}
+				<span class="body-text text-error">
+					{t('content.emergency_phone.error.messages.' + errorMessage)}
+				</span>
+			{/if}
 			<div class="flex items-center gap-4">
 				<a
 					href={currentUrl}

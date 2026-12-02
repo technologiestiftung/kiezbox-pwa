@@ -1,9 +1,9 @@
 <script lang="ts">
-	import logo_complete from '$lib/assets/logo-complete.svg';
-	import logo_sponsor from '$lib/assets/logo-sponsor.svg';
-	import logo from '$lib/assets/logo.svg';
-	import ts_berlin_logo from '$lib/assets/ts-berlin-logo.svg';
-	import { t } from '$lib/translations';
+	import logo_complete from '#lib/assets/logo-complete.svg';
+	import logo_sponsor from '#lib/assets/logo-sponsor.svg';
+	import logo from '#lib/assets/logo.svg';
+	import ts_berlin_logo from '#lib/assets/ts-berlin-logo.svg';
+	import { t } from '#lib/translations.js';
 </script>
 
 <div class="Footer-root bg-tsb-blau flex flex-col items-start justify-center space-y-6 p-6">

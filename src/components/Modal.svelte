@@ -1,8 +1,8 @@
 <script lang="ts">
-	import { browser } from '$app/environment';
-	import Button from '$lib/components/ui/button/button.svelte';
-	import { Toaster } from '$lib/components/ui/sonner';
-	import { t } from '$lib/translations';
+	import { browser } from '$app/env';
+	import Button from '#lib/components/ui/button/button.svelte';
+	import { Toaster } from '#lib/components/ui/sonner/index.ts';
+	import { t } from '#lib/translations.js';
 	import { CloseOutline } from 'carbon-icons-svelte';
 
 	let { children, isModal, close, disabled } = $props();
@@ -55,7 +55,8 @@
 	>
 		{@render children?.()}
 	</div>
-	<Toaster></Toaster>
+
+	<Toaster />
 </dialog>
 
 <style>

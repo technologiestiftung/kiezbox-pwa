@@ -321,6 +321,7 @@
 			}
 		},
 		"popup": {
+			"title": "Dettagli",
 			"labels": {
 				"free": "Gratuito",
 				"wheelchair": "Accessibile in sedia a rotelle",

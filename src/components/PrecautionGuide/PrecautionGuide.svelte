@@ -7,10 +7,10 @@
 		ThunderstormStrong,
 		EventIncident
 	} from 'carbon-icons-svelte';
-	import { createPrecautionTabItems } from '$lib/utils/precautionUtils';
-	import { i18n, t } from '$lib/translations';
-	import type { TabItem } from '$lib/types'; // Import your type if needed
-	import { NetworkStore } from '$lib/state/networkState.svelte';
+	import { createPrecautionTabItems } from '#lib/utils/precautionUtils.ts';
+	import { i18n, t } from '#lib/translations.js';
+	import type { TabItem } from '#lib/types.ts'; // Import your type if needed
+	import { NetworkStore } from '#lib/state/networkState.svelte.ts';
 
 	function getIcon(slug: string) {
 		const icons = {
