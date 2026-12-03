@@ -49,7 +49,7 @@
 						// https://osmfoundation.org/wiki/Licence/Attribution_Guidelines
 						attribution:
 							'<a href="https://openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a> ' +
-							'<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap contributors</a>',
+							'<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>',
 						maxzoom: city.maxzoom
 					}
 				},
@@ -102,6 +102,9 @@
 		});
 
 		// Add controls
+		// Added first: MapLibre prepends bottom controls and app.css reverses the column,
+		// so the first one ends up on top, above the geolocate/zoom buttons.
+		map.addControl(new maplibregl.AttributionControl({ compact: false }), 'bottom-right');
 		map.addControl(
 			new maplibregl.GeolocateControl({
 				positionOptions: { enableHighAccuracy: true },
@@ -111,7 +114,6 @@
 		);
 		map.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
 		map.addControl(new maplibregl.FullscreenControl(), 'top-right');
-		map.addControl(new maplibregl.AttributionControl({ compact: true }), 'bottom-right');
 
 		map.on(
 			'click',

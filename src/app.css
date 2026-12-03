@@ -267,11 +267,18 @@
 	.maplibregl-ctrl button.maplibregl-ctrl-geolocate .maplibregl-ctrl-icon {
 		background-image: url('/icons/map-controlls/geolocate.svg') !important;
 	}
-	.maplibregl-ctrl-attrib-button {
-		background-image: url('/icons/map-controlls/info.svg') !important;
+	.maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib {
+		writing-mode: vertical-rl;
+		transform: rotate(180deg) !important;
+		background: none !important;
+		padding: 0 !important;
+		margin: 0 20px 16px 0 !important;
+		font-size: 10px;
+		line-height: 1;
+		white-space: nowrap;
 	}
-	.maplibregl-ctrl-attrib-button:focus {
-		box-shadow: 0 0 2px 2px var(--color-purple-dark) !important;
+	.maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib a {
+		color: rgb(0 0 0 / 0.5);
 	}
 	.maplibregl-control-container .maplibregl-ctrl .maplibregl-ctrl-group {
 		box-shadow: none !important;
