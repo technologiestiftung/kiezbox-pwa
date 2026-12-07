@@ -178,7 +178,7 @@
 						},
 						"2": {
 							"text": "BBK hijyen ipuçları",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Hygiene/hygiene_node.html"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen.html"
 						}
 					}
 				},
@@ -191,7 +191,7 @@
 					"links": {
 						"1": {
 							"text": "Kişisel Önlemler hakkında daha fazla bilgi",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Feuer/_documents/feuer-vorsorgen_dossier1.html"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-vorsorgen_dossier1.html?nn=20586"
 						}
 					}
 				},
@@ -201,13 +201,19 @@
 					"links": {
 						"1": {
 							"text": "Yangın durumunda davranış kuralları",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Feuer/_documents/feuer-verhalten_dossier2.html"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html?nn=20586"
 						}
 					}
 				},
 				"3": {
 					"title": "Yangından Sonra",
-					"text": "Binaya yalnızca itfaiye izin verdiğinde girin. Çökme riski olabilir. İzin verildikten sonra durum tespiti yapın ve sigorta için kanıt olarak hasarları fotoğraflayın."
+					"text": "Binaya yalnızca itfaiye izin verdiğinde girin. Çökme riski olabilir. İzin verildikten sonra durum tespiti yapın ve sigorta için kanıt olarak hasarları fotoğraflayın.",
+					"links": {
+						"1": {
+							"text": "Yangından sonra davranış",
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-danach_dossier3.html?nn=20586"
+						}
+					}
 				},
 				"title": "Yangın"
 			},
@@ -232,7 +238,7 @@
 					"links": {
 						"1": {
 							"text": "Sel durumunda davranış kuralları",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Hochwasser/_documents/hochwasser-verhalten_dossier2.html?nn=20590"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Hochwasser/_documents/hochwasser-handeln_dossier2.html?nn=20590"
 						}
 					}
 				},
@@ -245,7 +251,7 @@
 					"links": {
 						"1": {
 							"text": "Kişisel Önlemler hakkında daha fazla bilgi",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-vorsorgen_dossier1.html?nn=20592"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Unwetter/_documents/unwetter-vorsorgen_dossier1.html?nn=20592"
 						}
 					}
 				},
@@ -255,7 +261,7 @@
 					"links": {
 						"1": {
 							"text": "Şiddetli hava durumunda davranış kuralları",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-verhalten_dossier2.html?nn=20592"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Unwetter/_documents/unwetter-handeln_dossier2.html?nn=20592"
 						}
 					}
 				},
@@ -265,7 +271,7 @@
 					"links": {
 						"1": {
 							"text": "Şiddetli hava durumundan sonra davranış",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-danach_dossier3.html?nn=20592"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Unwetter/_documents/unwetter-danach_dossier3.html?nn=20592"
 						}
 					}
 				},
@@ -278,7 +284,7 @@
 					"links": {
 						"1": {
 							"text": "Ten ve vücut üzerindeki etkiler",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
 						}
 					}
 				},
