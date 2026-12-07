@@ -1,6 +1,6 @@
 <script lang="ts">
 	let { isInCall } = $props();
-	import { t } from '$lib/translations';
+	import { t } from '#lib/translations.js';
 </script>
 
 {#if !isInCall}

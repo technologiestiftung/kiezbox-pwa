@@ -2,7 +2,7 @@
 	import { Accordion as AccordionPrimitive, type WithoutChildrenOrChild } from "bits-ui";
 	import type { Snippet } from "svelte";
 	import { slide } from "svelte/transition";
-	import { cn } from "$lib/utils.js";
+	import { cn } from "#lib/utils.ts";
 
 	let {
 		ref = $bindable(null),

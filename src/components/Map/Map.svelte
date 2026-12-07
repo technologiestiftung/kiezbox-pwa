@@ -1,10 +1,10 @@
 <script lang="ts">
-	import { cityUrl, getCity } from '$lib/config/city';
-	import { LAYER_STYLE } from '$lib/config/layer-style-positron';
-	import { LAYER_STYLE_TERRAIN } from '$lib/config/layer-style-terrain';
-	import { poiLayers } from '$lib/config/poi';
-	import { NetworkStore } from '$lib/state/networkState.svelte';
-	import { mapState, poiState } from '$lib/state/state.svelte';
+	import { cityUrl, getCity } from '#lib/config/city.ts';
+	import { LAYER_STYLE } from '#lib/config/layer-style-positron.ts';
+	import { LAYER_STYLE_TERRAIN } from '#lib/config/layer-style-terrain.ts';
+	import { poiLayers } from '#lib/config/poi.ts';
+	import { NetworkStore } from '#lib/state/networkState.svelte.ts';
+	import { mapState, poiState } from '#lib/state/state.svelte.ts';
 	import * as maplibregl from 'maplibre-gl';
 	import type { AddLayerObject, LngLatLike } from 'maplibre-gl';
 	import 'maplibre-gl/dist/maplibre-gl.css';
@@ -45,7 +45,11 @@
 					openmaptiles: {
 						type: 'vector',
 						tiles: [cityUrl('tiles/{z}/{x}/{y}.pbf')],
-						attribution: '© OpenStreetMap contributors',
+						// Required by the ODbL (OSM data) and CC-BY (OpenMapTiles schema/style), see
+						// https://osmfoundation.org/wiki/Licence/Attribution_Guidelines
+						attribution:
+							'<a href="https://openmaptiles.org/" target="_blank" rel="noopener">© OpenMapTiles</a> ' +
+							'<a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a>',
 						maxzoom: city.maxzoom
 					}
 				},
@@ -98,6 +102,9 @@
 		});
 
 		// Add controls
+		// Added first: MapLibre prepends bottom controls and app.css reverses the column,
+		// so the first one ends up on top, above the geolocate/zoom buttons.
+		map.addControl(new maplibregl.AttributionControl({ compact: false }), 'bottom-right');
 		map.addControl(
 			new maplibregl.GeolocateControl({
 				positionOptions: { enableHighAccuracy: true },

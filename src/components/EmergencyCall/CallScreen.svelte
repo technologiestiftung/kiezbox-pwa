@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Button from '$lib/components/ui/button/button.svelte';
-	import { t } from '$lib/translations';
+	import Button from '#lib/components/ui/button/button.svelte';
+	import { t } from '#lib/translations.js';
 	import { Microphone, MicrophoneOff, VolumeMute, VolumeUp } from 'carbon-icons-svelte';
 	import EmergencyCallButton from './EmergencyCallButton.svelte';
 

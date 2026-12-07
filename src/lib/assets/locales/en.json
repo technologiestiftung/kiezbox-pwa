@@ -164,7 +164,7 @@
 					"links": {
 						"1": {
 							"text": "BBK packing list",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Notgepaeck/notgepaeck_node.html"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Personal-Preparedness/Emergency-pack/emergency-pack_node.html"
 						}
 					}
 				},
@@ -174,11 +174,11 @@
 					"links": {
 						"1": {
 							"text": "BBK home medicine cabinet information",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Hausapotheke/hausapotheke_node.html"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Personal-Preparedness/Medicine-cabinet/medicine-cabinet_node.html"
 						},
 						"2": {
 							"text": "BBK hygiene tips",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Hygiene/hygiene_node.html"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Personal-Preparedness/Hygiene/hygiene_node.html"
 						}
 					}
 				},
@@ -191,7 +191,7 @@
 					"links": {
 						"1": {
 							"text": "More information on personal precautions",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Feuer/_documents/feuer-vorsorgen_dossier1.html"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Fire/_documents/fire_bevore_dossiere1.html?nn=87664"
 						}
 					}
 				},
@@ -201,13 +201,19 @@
 					"links": {
 						"1": {
 							"text": "Behavioral guidelines for fires",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Feuer/_documents/feuer-verhalten_dossier2.html"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Fire/_documents/fire_behaviour_dossier2.html?nn=87664"
 						}
 					}
 				},
 				"3": {
 					"title": "After the Fire",
-					"text": "Only enter the building once it has been cleared by the fire department. There may be a risk of collapse. After clearance, conduct an inventory and photograph any damage as proof for insurance."
+					"text": "Only enter the building once it has been cleared by the fire department. There may be a risk of collapse. After clearance, conduct an inventory and photograph any damage as proof for insurance.",
+					"links": {
+						"1": {
+							"text": "Behavior after a fire",
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Fire/_documents/fire_after_dossier3.html?nn=87664"
+						}
+					}
 				},
 				"title": "Fire"
 			},
@@ -232,7 +238,7 @@
 					"links": {
 						"1": {
 							"text": "Guidelines for behavior during flooding",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Hochwasser/_documents/hochwasser-verhalten_dossier2.html?nn=20590"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Floods/_documents/floods_behaviour_dossier2.html?nn=87672"
 						}
 					}
 				},
@@ -245,7 +251,7 @@
 					"links": {
 						"1": {
 							"text": "More information on personal precautions",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-vorsorgen_dossier1.html?nn=20592"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Severe-weather/_documents/severeweather_bevore_dossiere1.html?nn=87680"
 						}
 					}
 				},
@@ -255,7 +261,7 @@
 					"links": {
 						"1": {
 							"text": "Behavior guidelines for severe weather",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-verhalten_dossier2.html?nn=20592"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Severe-weather/_documents/severeweather_behaviour_dossier2.html?nn=87680"
 						}
 					}
 				},
@@ -265,7 +271,7 @@
 					"links": {
 						"1": {
 							"text": "Behavior after severe weather",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-danach_dossier3.html?nn=20592"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/Severe-weather/_documents/severeweather_after_dossier3.html?nn=87680"
 						}
 					}
 				},
@@ -278,7 +284,7 @@
 					"links": {
 						"1": {
 							"text": "Effects on skin and body",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
+							"href": "https://www.bbk.bund.de/EN/Prepare-for-disasters/Recommendations/CBRN-hazardous-substances/_documents/cbrn_differences_dossier1.html?nn=87648"
 						}
 					}
 				},
@@ -321,6 +327,7 @@
 			}
 		},
 		"popup": {
+			"title": "Details",
 			"labels": {
 				"free": "Free of charge",
 				"wheelchair": "Wheelchair accessible",

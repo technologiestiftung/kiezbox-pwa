@@ -178,7 +178,7 @@
 						},
 						"2": {
 							"text": "Consigli di igiene del BBK",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Hygiene/hygiene_node.html"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Hygiene-in-Notsituationen/hygiene-in-notsituationen.html"
 						}
 					}
 				},
@@ -191,7 +191,7 @@
 					"links": {
 						"1": {
 							"text": "Maggiori info sulle precauzioni personali",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Feuer/_documents/feuer-vorsorgen_dossier1.html"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-vorsorgen_dossier1.html?nn=20586"
 						}
 					}
 				},
@@ -201,13 +201,19 @@
 					"links": {
 						"1": {
 							"text": "Regole di comportamento in caso di incendio",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Feuer/_documents/feuer-verhalten_dossier2.html"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-verhalten_dossier2.html?nn=20586"
 						}
 					}
 				},
 				"3": {
 					"title": "Dopo l’incendio",
-					"text": "Entra nell’edificio solo se è stato dichiarato libero dai Vigili del Fuoco. Potrebbe esserci rischio di crollo. Dopo il via libera, fai un inventario e fotografa i danni come prova per l’assicurazione."
+					"text": "Entra nell’edificio solo se è stato dichiarato libero dai Vigili del Fuoco. Potrebbe esserci rischio di crollo. Dopo il via libera, fai un inventario e fotografa i danni come prova per l’assicurazione.",
+					"links": {
+						"1": {
+							"text": "Comportamento dopo l’incendio",
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Brandschutz/_documents/feuer-danach_dossier3.html?nn=20586"
+						}
+					}
 				},
 				"title": "Incendio"
 			},
@@ -232,7 +238,7 @@
 					"links": {
 						"1": {
 							"text": "Regole di comportamento in caso di alluvione",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Hochwasser/_documents/hochwasser-verhalten_dossier2.html?nn=20590"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Hochwasser/_documents/hochwasser-handeln_dossier2.html?nn=20590"
 						}
 					}
 				},
@@ -245,7 +251,7 @@
 					"links": {
 						"1": {
 							"text": "Maggiori info sulle precauzioni personali",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-vorsorgen_dossier1.html?nn=20592"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Unwetter/_documents/unwetter-vorsorgen_dossier1.html?nn=20592"
 						}
 					}
 				},
@@ -255,7 +261,7 @@
 					"links": {
 						"1": {
 							"text": "Regole di comportamento in caso di maltempo",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-verhalten_dossier2.html?nn=20592"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Unwetter/_documents/unwetter-handeln_dossier2.html?nn=20592"
 						}
 					}
 				},
@@ -265,7 +271,7 @@
 					"links": {
 						"1": {
 							"text": "Comportamento dopo il maltempo",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Unwetter/_documents/unwetter-danach_dossier3.html?nn=20592"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Mit-Naturgefahren-umgehen/Unwetter/_documents/unwetter-danach_dossier3.html?nn=20592"
 						}
 					}
 				},
@@ -278,7 +284,7 @@
 					"links": {
 						"1": {
 							"text": "Effetti sulla pelle e sul corpo",
-							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Tipps-Notsituationen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
+							"href": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Schutz-suchen/Gefahrstoff-Freisetzung/_documents/gefahrstoff-unterschiede_dossier1.html?nn=20588"
 						}
 					}
 				},
@@ -321,6 +327,7 @@
 			}
 		},
 		"popup": {
+			"title": "Dettagli",
 			"labels": {
 				"free": "Gratuito",
 				"wheelchair": "Accessibile in sedia a rotelle",

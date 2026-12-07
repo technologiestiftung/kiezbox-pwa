@@ -245,7 +245,7 @@
 		width: 32px !important;
 		height: 32px !important;
 	}
-	.maplibregl-control-container .maplibregl-ctrl,
+	.maplibregl-control-container .maplibregl-ctrl:not(.maplibregl-ctrl-attrib),
 	.maplibregl-ctrl-group {
 		border: 1px solid var(--color-purple-dark) !important;
 		background: var(--color-white) !important;
@@ -267,6 +267,19 @@
 	.maplibregl-ctrl button.maplibregl-ctrl-geolocate .maplibregl-ctrl-icon {
 		background-image: url('/icons/map-controlls/geolocate.svg') !important;
 	}
+	.maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib {
+		writing-mode: vertical-rl;
+		transform: rotate(180deg) !important;
+		background: none !important;
+		padding: 0 !important;
+		margin: 0 20px 16px 0 !important;
+		font-size: 10px;
+		line-height: 1;
+		white-space: nowrap;
+	}
+	.maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib a {
+		color: rgb(0 0 0 / 0.5);
+	}
 	.maplibregl-control-container .maplibregl-ctrl .maplibregl-ctrl-group {
 		box-shadow: none !important;
 	}
@@ -276,7 +289,9 @@
 	.maplibregl-ctrl-bottom-right {
 		display: flex !important;
 		flex-direction: column-reverse !important;
+		align-items: flex-end !important;
 	}
+
 	.maplibregl-popup-content {
 		background: none !important;
 		border-radius: none !important;

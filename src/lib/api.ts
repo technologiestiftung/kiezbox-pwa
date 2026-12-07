@@ -1,4 +1,4 @@
-import { getBox } from '$lib/config/box';
+import { getBox } from '#lib/config/box.ts';
 
 export const apiFetch = async (resource: string, options: RequestInit = {}): Promise<unknown> => {
 	// Read per call: the API URL comes from /box.json, which is loaded after this module
