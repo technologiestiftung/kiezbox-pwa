@@ -1,3 +1,17 @@
+# [1.3.0](https://github.com/technologiestiftung/kiezbox-pwa/compare/v1.2.1...v1.3.0) (2026-12-07)
+
+### Bug Fixes
+
+- change to compact button ([45b3ff7](https://github.com/technologiestiftung/kiezbox-pwa/commit/45b3ff7b84ae8a8297564e18be2b26ef139c125d))
+- error message and add missing locales ([72503e1](https://github.com/technologiestiftung/kiezbox-pwa/commit/72503e1ae89532e2b43fbef65ce6a2f7f5d1bfa3))
+- move attribution to right side ([bf03424](https://github.com/technologiestiftung/kiezbox-pwa/commit/bf034244365da60c0b69c1a84e881a8bb64031bc))
+- update outdated BBK links ([7c84cbd](https://github.com/technologiestiftung/kiezbox-pwa/commit/7c84cbd7b5dad162f290a41c95aeb71cbdb89471))
+
+### Features
+
+- add attribution ([93f750a](https://github.com/technologiestiftung/kiezbox-pwa/commit/93f750a51eef1b00d708ebe56fbd146e11d0a79e))
+- update schedule ([568a48b](https://github.com/technologiestiftung/kiezbox-pwa/commit/568a48bfc09f4b2cb5f36d00f831b7a21982b1ce))
+
 ## [1.2.1](https://github.com/technologiestiftung/kiezbox-pwa/compare/v1.2.0...v1.2.1) (2026-11-25)
 
 ### Bug Fixes
