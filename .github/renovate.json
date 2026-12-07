@@ -3,7 +3,8 @@
 	"extends": ["config:recommended", ":semanticCommits", ":semanticCommitTypeAll(chore)"],
 	"baseBranchPatterns": ["staging"],
 	"timezone": "Europe/Berlin",
-	"schedule": ["before 7am on the first day of the month"],
+	"description": "Schedule monthly before 6 AM on the 15th",
+	"schedule": ["* 0-5 15 * *"],
 	"minimumReleaseAge": "14 days",
 	"prConcurrentLimit": 3,
 	"packageRules": [
